@@ -1,0 +1,62 @@
+Git Commands - Git Bash
+
+Git Init: Ele "vigia" a pasta e você se torna o master 
+
+Git add: Modifica os arquivos
+
+Ls: Mostra Listas 
+
+git add readme.md: ele vai vigiar somente um arquivo 
+
+Git Status: Ele vê as pastas atuais do Git
+
+cd: Entrar na pasta (escreva o nome da onde quer entrar por exemplo: cd desktop ou caso já esteja lá escreva cd e o nome da pasta no qual deseja entrar)
+
+Git commit: Cria uma nova versão do arquivo selecionado
+
+Git Config --global user.name: Serve para o computador saber quem você é 
+
+Git config --global user.email: Serve para o computador saber seu Gmail
+
+Git add . : Verifica todos os arquivos
+
+Git commit -m: "ele faz um comentário"
+
+:q! : para sair da area de texto (Nunca escreva Git Commit sem nada se não você para nesta área)
+
+git remote add origin: serve para conectar seu repositório local a um repositório remoto. (adicionar repositórios remotos
+listar os remotos existentes)
+
+git branch : Caso esteja na Master ele vai mudar para a main ( mais ou menos isso)
+
+git push: ele envia as informaçoes locais para o repositorio online (usa esse endereço salvo para enviar os commits)
+
+
+Passo a passo dos comandos para enviar no github caso precise atualizar algo
+
+Git Status: para ver os arquivos novos e arquivos modificados o que também não foi enviado ao commit)
+
+Git add . (para enviar novamente o arquivo, caso ele seja um arquivo especifico utilize: git add nome do arquivo)
+
+git commit -m: "descrição do que foi alterado"
+
+git push origin main: para enviar ao GitHub (caso sua branch esteja com outro nome master ou main: git push origin nome-da-branch)
+
+
+Resumo Geral para se decorar 
+
+git status
+git add .
+git commit -m "mensagem"
+git push
+
+
+Para iniciar no GitBash
+
+Cd desktop
+
+cd e o nome da pasta 
+
+
+
+
